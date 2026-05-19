@@ -3,8 +3,10 @@
 A small Android converter with two swipeable tabs for quick temperature and distance calculations. The app keeps the lab structure simple while giving the interface a clean, personal finish.
 
 <p>
-  <img width="300" alt="Temperature converter screen" src="docs/screenshots/temperature.png" />
-  <img width="300" alt="Distance converter screen" src="docs/screenshots/distance.png" />
+  
+  <img width="300" alt="temperature" src="https://github.com/user-attachments/assets/c46d0eb5-1c8f-4155-b869-1b4d32c14ea0" />
+<img width="300" alt="distance" src="https://github.com/user-attachments/assets/ff225fe9-fef1-45fe-a9c3-6cdeb52d90a3" />
+
 </p>
 
 ## Overview
